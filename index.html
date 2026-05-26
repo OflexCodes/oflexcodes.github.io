@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ofentje Phala — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Floating petal particles -->
+  <div class="petals" aria-hidden="true">
+    <div class="petal p1">✿</div>
+    <div class="petal p2">❀</div>
+    <div class="petal p3">✾</div>
+    <div class="petal p4">✿</div>
+    <div class="petal p5">❀</div>
+    <div class="petal p6">✾</div>
+    <div class="petal p7">✿</div>
+    <div class="petal p8">❀</div>
+  </div>
+
+  <!-- ── NAVBAR ───────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="logo">
+      <span class="logo-script">Ofentje</span>
+      <span class="logo-dot">.</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ── HOME ─────────────────────────────────── -->
+  <section class="home" id="home">
+    <div class="home-content">
+      <p class="home-greeting">Hello, I'm</p>
+      <h1 class="home-name">Ofentje <br><em>Phala</em></h1>
+      <p class="home-role">
+        <span class="role-tag">Software Developer</span>
+        <span class="role-sep">·</span>
+        <span class="role-tag">QA Engineer</span>
+      </p>
+      <p class="home-bio">Creating clean, reliable digital experiences, from pixel-perfect frontends to bulletproof test suites.</p>
+      <div class="home-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+      <div class="home-social">
+        <a href="https://github.com/OflexCodes" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="www.linkedin.com/in/ofentje-phala-1479ab21a" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mamatimeofentje@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="home-visual">
+      <div class="img-ring">
+        <div class="img-circle">
+          <img src="images/ChatGPT Image May 14, 2026, 03_03_48 PM.png" alt="Ofentje Phala" onerror="this.style.display='none'; this.parentElement.classList.add('no-img')"/>
+          <div class="img-placeholder" aria-hidden="true">OP</div>
+        </div>
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <svg class="flower-ring" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g opacity="0.35">
+            <circle cx="200" cy="32" r="10" fill="#e8789e"/>
+            <circle cx="280" cy="60" r="7" fill="#d4a0b8"/>
+            <circle cx="340" cy="140" r="10" fill="#e8789e"/>
+            <circle cx="368" cy="220" r="7" fill="#d4a0b8"/>
+            <circle cx="340" cy="300" r="10" fill="#e8789e"/>
+            <circle cx="280" cy="360" r="7" fill="#d4a0b8"/>
+            <circle cx="200" cy="388" r="10" fill="#e8789e"/>
+            <circle cx="120" cy="360" r="7" fill="#d4a0b8"/>
+            <circle cx="60"  cy="300" r="10" fill="#e8789e"/>
+            <circle cx="32"  cy="220" r="7" fill="#d4a0b8"/>
+            <circle cx="60"  cy="140" r="10" fill="#e8789e"/>
+            <circle cx="120" cy="60"  r="7" fill="#d4a0b8"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────── -->
+  <section class="section about" id="about">
+    <div class="section-inner">
+      <div class="about-img-wrap">
+        <div class="about-img-frame">
+          <img src="images/ChatGPT Image May 14, 2026, 03_03_48 PM.png" alt="Ofentje Phala" onerror="this.style.display='none'; this.parentElement.classList.add('no-img')"/>
+          <div class="img-placeholder" aria-hidden="true">OP</div>
+        </div>
+        <div class="about-flower" aria-hidden="true">✿</div>
+      </div>
+      <div class="about-text">
+        <span class="section-label">About Me</span>
+        <h2 class="section-title">Software Developer <em>& Tester</em></h2>
+        <p>I'm a Software Engineer in Testing and Frontend Developer who enjoys creating clean, user-friendly digital experiences while making sure everything works smoothly behind the scenes.</p>
+        <p>I love combining creativity with technology, from designing responsive interfaces to testing applications for quality and reliability. I work with technologies like <strong>Java, C#, JavaScript, React, Selenium,</strong> and <strong>SQL</strong>, with experience in both frontend development and software testing.</p>
+        <p>Outside of coding, I'm passionate about growth, creativity, and bringing positive energy into every space, a soft life girl in tech, building a career one project at a time 💻✨</p>
+        <div class="skills-grid">
+          <div class="skill-chip"><i class="fab fa-js"></i> JavaScript</div>
+          <div class="skill-chip"><i class="fab fa-react"></i> React</div>
+          <div class="skill-chip"><i class="fab fa-java"></i> Java</div>
+          <div class="skill-chip"><i class="fas fa-code"></i> C#</div>
+          <div class="skill-chip"><i class="fas fa-vial"></i> Selenium</div>
+          <div class="skill-chip"><i class="fas fa-database"></i> SQL</div>
+          <div class="skill-chip"><i class="fas fa-bug"></i> QA Testing</div>
+          <div class="skill-chip"><i class="fab fa-html5"></i> HTML/CSS</div>
+        </div>
+        <a href="Ofentje_Mamatime_Phala_CV.pdf" class="btn btn-primary" download>Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ──────────────────────────────── -->
+  <section class="section projects" id="projects">
+    <div class="section-header">
+      <span class="section-label">My Work</span>
+      <h2 class="section-title">Featured <em>Projects</em></h2>
+      <p class="section-sub">A selection of things I've built and tested</p>
+    </div>
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-card-top" style="--card-hue: #f9d4e5;">
+          <div class="project-icon"><i class="fas fa-shopping-bag"></i></div>
+          <div class="project-tags">
+            <span>React</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>E-Commerce Frontend</h3>
+          <p>A responsive online store UI with product filtering, cart management, and smooth checkout flow built in React.</p>
+          <div class="project-links">
+            <a href="#"><i class="fab fa-github"></i> Code</a>
+            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top" style="--card-hue: #e8d4f9;">
+          <div class="project-icon"><i class="fas fa-vial"></i></div>
+          <div class="project-tags">
+            <span>Selenium</span><span>Java</span><span>TestNG</span>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>Automation Test Suite</h3>
+          <p>End-to-end automated test suite for a banking web application using Selenium WebDriver and the Page Object Model pattern.</p>
+          <div class="project-links">
+            <a href="#"><i class="fab fa-github"></i> Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top" style="--card-hue: #d4edf9;">
+          <div class="project-icon"><i class="fas fa-tasks"></i></div>
+          <div class="project-tags">
+            <span>C#</span><span>SQL</span><span>.NET</span>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>Task Management API</h3>
+          <p>RESTful API built with C# and .NET for managing tasks and projects, with full CRUD operations and SQL database integration.</p>
+          <div class="project-links">
+            <a href="#"><i class="fab fa-github"></i> Code</a>
+            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card-top" style="--card-hue: #f9ead4;">
+          <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>Portfolio Website</h3>
+          <p>This very portfolio,  designed and built from scratch with a soft, floral aesthetic, smooth animations, and fully responsive layout.</p>
+          <div class="project-links">
+            <a href="#"><i class="fab fa-github"></i> Code</a>
+            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ────────────────────────────── -->
+  <section class="section experience" id="experience">
+    <div class="section-header">
+      <span class="section-label">My Journey</span>
+      <h2 class="section-title">Experience &amp; <em>Education</em></h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item" data-side="left">
+        <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-type work">Work</span>
+          <h3>Software Developer in Testing</h3>
+          <p class="timeline-company">Rofane Consulting</p>
+          <p class="timeline-date"><i class="fas fa-calendar-alt"></i> 2025 — Present</p>
+          <p>Developing and maintaining automated test frameworks, performing manual and automated testing, and contributing to frontend features using JavaScript and React.</p>
+          <div class="timeline-tags">
+            <span>Selenium</span><span>Java</span><span>JavaScript</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-side="right">
+        <div class="timeline-dot"><i class="fas fa-laptop-code"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-type work">Work</span>
+          <h3>Junior Frontend Developer</h3>
+          <p class="timeline-company">Fly Angelo</p>
+          <p class="timeline-date"><i class="fas fa-calendar-alt"></i> 2024 — 2025</p>
+          <p>Built responsive web interfaces, collaborated with designers to implement pixel-perfect UIs, and wrote clean, maintainable HTML, CSS, and JavaScript.</p>
+          <div class="timeline-tags">
+            <span>HTML</span><span>CSS</span><span>React</span>
+          </div>
+        </div>
+      </div>
+      <div class="timeline-item" data-side="right">
+        <div class="timeline-dot"><i class="fas fa-laptop-code"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-type work">Work</span>
+          <h3>Software Developer</h3>
+          <p class="timeline-company">Rysun</p>
+          <p class="timeline-date"><i class="fas fa-calendar-alt"></i> 2021 — 2023</p>
+          <p>Engineered responsive web applications using C# and Blazor, collaborating with teams to deliver pixel-perfect UIs and clean, maintainable .NET code</p>
+          <div class="timeline-tags">
+            <span>c#</span><span>.Net</span><span>Blazor</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-side="left">
+        <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+        <div class="timeline-card">
+          <span class="timeline-type edu">Education</span>
+          <h3>Degree in Mathematical Science</h3>
+          <p class="timeline-company">University of Limpopo</p>
+          <p class="timeline-date"><i class="fas fa-calendar-alt"></i> 2019 — 2022</p>
+          <p>Studied computer sciences, database management, systems analysis, and web technologies. Graduated with distinction.</p>
+          <div class="timeline-tags">
+            <span>Java</span><span>SQL</span><span>C#</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT ───────────────────────────────── -->
+  <section class="section contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <span class="section-label">Say Hello</span>
+        <h2 class="section-title">Let's <em>Connect</em></h2>
+        <p>I'm open to new opportunities, collaborations, or just a friendly chat. Feel free to reach out!</p>
+        <div class="contact-details">
+          <a href="mamatimeofentje@gmail.com" class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <p class="contact-label">Email</p>
+              <p class="contact-value">mamatimeofentje@gmail.com</p>
+            </div>
+          </a>
+          <a href="www.linkedin.com/in/ofentje-phala-1479ab21a" class="contact-item" target="_blank">
+            <div class="contact-icon"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <p class="contact-label">LinkedIn</p>
+              <p class="contact-value">linkedin.com/in/ofentje-phala</p>
+            </div>
+          </a>
+          <a href="https://github.com/OflexCodes" class="contact-item" target="_blank">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <p class="contact-label">GitHub</p>
+              <p class="contact-value">github.com/OflexCodes</p>
+            </div>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Jane Doe" required/>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required/>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="Let's work together!"/>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or just say hi 🌸" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-success" id="formSuccess">✨ Message sent! I'll get back to you soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-logo"><span class="logo-script">Ofentje</span><span class="logo-dot">.</span></p>
+      <p class="footer-copy">© <span id="year"></span> Ofentje Phala. Crafted with 🌸 and lots of coffee.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:ofentse@email.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
